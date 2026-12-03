@@ -77,8 +77,40 @@ The following screenshots document selected stages of the investigation:
 - DMARC lookup results
 - Sanitised investigation summary
 
+- ### 1. Email Header Analysis
+![Email Header Analysis](evidence/email-header-analysis.png)
+
+### 2. Investigation Summary
+![Investigation Summary](evidence/investigation-summary.png)
+
+### 3. MXToolbox Results
+
+**DMARC Lookup - Domain: yobow.cn**
+![MXToolbox DMARC Lookup](evidence/mxtoolbox-dmarc.png)
+
+**DNS Lookup - Domain: yobow.cn**
+![MXToolbox DNS Lookup](evidence/mxtoolbox-dns.png)
+
+**MX Lookup - Domain: yobow.cn**
+![MXToolbox MX Lookup](evidence/mxtoolbox-mx.png)
+
+### 4. VirusTotal Results
+
+**Domain Reputation - yobow.cn**
+![VirusTotal Domain Reputation](evidence/virustotal-domain.png)
+
+**Additional Domain Results - yobow.cn**
+![VirusTotal Additional Domain Results](evidence/virustotal-domain2.png)
+
+**IP Address Reputation - 183.56.179.169**
+![VirusTotal IP Reputation](evidence/virustotal-ip.png)
+
+**Additional IP Results - 183.56.179.169**
+![VirusTotal Additional IP Results](evidence/virustotal-ip2.png)
+
 
 Training Programme: MYDFIR Forge | SOC Analyst Training
 Project: First Email Analysis
+
 This project was completed as part of my practical learning journey through the MYDFIR Forge SOC Analyst training programme.
 Assessment: Likely phishing
