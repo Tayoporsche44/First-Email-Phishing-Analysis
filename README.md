@@ -76,7 +76,7 @@ The following screenshots document selected stages of the investigation:
 - MXToolbox MX and DNS lookups
 - DMARC lookup results
 - Sanitised investigation summary
-⸻
+
 
 Training Programme: MYDFIR Forge | SOC Analyst Training
 Project: First Email Analysis
