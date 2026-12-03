@@ -18,10 +18,10 @@ Investigation Objectives
 
 Tools Used
 
-* VirusTotal — IP address and domain reputation checks.
-* MXToolbox — MX, DNS and DMARC lookups.
-* WHOIS — Domain registration research.
-* Email header analysis — Examination of authentication and sender information.
+* VirusTotal - IP address and domain reputation checks.
+* MXToolbox - MX, DNS and DMARC lookups.
+* WHOIS - Domain registration research.
+* Email header analysis - Examination of authentication and sender information.
 
 Key Findings
 
